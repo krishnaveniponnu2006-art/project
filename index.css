@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body{
+background-image: url(../../../project/frontend/src/library/lib.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
